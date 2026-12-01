@@ -180,7 +180,7 @@ export default function ArchitectureSlide({ step = 4 }: { step?: number }) {
               >
                 <div className="inline-block px-3 py-1 mb-4 rounded-full border border-white/20 bg-white/5 text-xs font-mono text-white/70">LAYER 2</div>
                 <h3 className="text-3xl text-white font-semibold mb-3">Risk Engine</h3>
-                <p className="text-[#8A8D93] leading-relaxed">Limits, auto-exit and liquidation keep every agent within safe bounds.</p>
+                <p className="text-[#8A8D93] leading-relaxed">Guardrails the agent can't break, and fast liquidation that protects the loan, whatever the agent trades.</p>
               </motion.div>
             )}
           </AnimatePresence>
@@ -301,7 +301,7 @@ export default function ArchitectureSlide({ step = 4 }: { step?: number }) {
                 <div className="inline-block px-3 py-1 mb-3 rounded-full border border-white/20 bg-white/5 text-[10px] font-mono text-white/70">LAYER 2</div>
                 <h3 className="text-xl text-white font-semibold mb-2">Risk Engine</h3>
                 <p className="text-sm text-[#8A8D93] leading-relaxed">
-                  Limits, auto-exit and liquidation keep every agent within safe bounds.
+                  Guardrails the agent can't break, and fast liquidation that protects the loan, whatever the agent trades.
                 </p>
               </motion.div>
             )}

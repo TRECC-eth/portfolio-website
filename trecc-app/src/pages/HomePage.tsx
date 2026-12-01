@@ -16,7 +16,7 @@ export default function HomePage() {
   /*
     STEP MAPPING:
     0 = Hero
-    1–5 = Dashboard (five beats: wallet, credit, invest, guardrails, router)
+    1–5 = Dashboard (five beats: account, lend, swap, guardrails, best execution)
     6–9 = Architecture (its own steps 4–7: accounts, router, risk engine, developer kit)
     10 = Footer
   */
