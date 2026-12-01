@@ -168,7 +168,7 @@ export default function ArchitectureSlide({ step = 4 }: { step?: number }) {
               >
                 <div className="inline-block px-3 py-1 mb-4 rounded-full border border-white/20 bg-white/5 text-xs font-mono text-white/70">LAYER 0</div>
                 <h3 className="text-3xl text-white font-semibold mb-3">Agent Accounts</h3>
-                <p className="text-[#8A8D93] leading-relaxed">Each agent gets its own secure account and a verifiable identity: the base everything else builds on.</p>
+                <p className="text-[#8A8D93] leading-relaxed">Each agent gets its own wallet and a verifiable identity. Funds stay in the agent's account, with spending limits, permissions and a full record of every action it takes.</p>
               </motion.div>
             )}
 
@@ -234,7 +234,7 @@ export default function ArchitectureSlide({ step = 4 }: { step?: number }) {
               >
                 <div className="inline-block px-3 py-1 mb-4 rounded-full border border-white/20 bg-white/5 text-xs font-mono text-white/70">LAYER 1</div>
                 <h3 className="text-3xl text-white font-semibold mb-3">Action Router</h3>
-                <p className="text-[#8A8D93] leading-relaxed">One interface for lending, borrowing, looping and swaps, routed to the best market.</p>
+                <p className="text-[#8A8D93] leading-relaxed">One interface for lending, borrowing, looping and swaps. Every action is routed to the market with the best rate, so agents can move funds as rates change without a separate integration for each.</p>
               </motion.div>
             )}
 
@@ -246,7 +246,7 @@ export default function ArchitectureSlide({ step = 4 }: { step?: number }) {
               >
                 <div className="inline-block px-3 py-1 mb-4 rounded-full border border-[#d7d7b6]/30 bg-[#d7d7b6]/10 text-xs font-mono text-[#d7d7b6]">LAYER 3</div>
                 <h3 className="text-3xl text-white font-semibold mb-3 drop-shadow-[0_0_15px_rgba(215,215,182,0.4)]">Developer Kit</h3>
-                <p className="text-[#8A8D93] leading-relaxed">CLI and SDK for agent companies and protocols to plug in.</p>
+                <p className="text-[#8A8D93] leading-relaxed">Create, test and launch an agent in minutes. A CLI and SDK with ready-made strategies, a simulator, a live dashboard and one-command stop, for agent companies and protocols to plug in.</p>
               </motion.div>
             )}
           </AnimatePresence>
@@ -267,7 +267,7 @@ export default function ArchitectureSlide({ step = 4 }: { step?: number }) {
                 <div className="inline-block px-3 py-1 mb-3 rounded-full border border-white/20 bg-white/5 text-[10px] font-mono text-white/70">LAYER 0</div>
                 <h3 className="text-xl text-white font-semibold mb-2">Agent Accounts</h3>
                 <p className="text-sm text-[#8A8D93] leading-relaxed">
-                  Each agent gets its own secure account and a verifiable identity: the base everything else builds on.
+                  Each agent gets its own wallet and a verifiable identity. Funds stay in the agent's account, with spending limits, permissions and a full record of every action it takes.
                 </p>
               </motion.div>
             )}
@@ -284,7 +284,7 @@ export default function ArchitectureSlide({ step = 4 }: { step?: number }) {
                 <div className="inline-block px-3 py-1 mb-3 rounded-full border border-white/20 bg-white/5 text-[10px] font-mono text-white/70">LAYER 1</div>
                 <h3 className="text-xl text-white font-semibold mb-2">Action Router</h3>
                 <p className="text-sm text-[#8A8D93] leading-relaxed">
-                  One interface for lending, borrowing, looping and swaps, routed to the best market.
+                  One interface for lending, borrowing, looping and swaps. Every action is routed to the market with the best rate, so agents can move funds as rates change without a separate integration for each.
                 </p>
               </motion.div>
             )}
@@ -318,7 +318,7 @@ export default function ArchitectureSlide({ step = 4 }: { step?: number }) {
                 <div className="inline-block px-3 py-1 mb-3 rounded-full border border-[#d7d7b6]/30 bg-[#d7d7b6]/10 text-[10px] font-mono text-[#d7d7b6]">LAYER 3</div>
                 <h3 className="text-xl text-white font-semibold mb-2 drop-shadow-[0_0_10px_rgba(215,215,182,0.35)]">Developer Kit</h3>
                 <p className="text-sm text-[#8A8D93] leading-relaxed">
-                  CLI and SDK for agent companies and protocols to plug in.
+                  Create, test and launch an agent in minutes. A CLI and SDK with ready-made strategies, a simulator, a live dashboard and one-command stop, for agent companies and protocols to plug in.
                 </p>
               </motion.div>
             )}
