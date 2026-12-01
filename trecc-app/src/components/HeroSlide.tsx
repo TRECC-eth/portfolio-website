@@ -62,7 +62,7 @@ export default function HeroSlide({ active = true }: { active?: boolean }) {
 
           {/* 👇 UPDATED P TAG: Scaled down text for narrow screens to maintain readability 👇 */}
           <p className="text-sm sm:text-lg md:text-xl max-w-xl sm:max-w-2xl mx-auto mb-0 sm:mb-12 font-light text-[#8A8D93] leading-relaxed px-3 sm:px-0">
-            One integration for agents to hold funds, access credit and act across DeFi,
+            One integration for agents to hold funds, access credit and act across markets,
             with guardrails built in. Built for agent companies and protocols.
           </p>
 
