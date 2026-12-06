@@ -44,12 +44,21 @@ export default function Navbar({ isLightMode = false, hideWaitlist = false }: Na
 
             {/* Center Links */}
             <div className="hidden md:flex items-center gap-8 md:justify-self-center">
+              <Link
+                to="/connect"
+                className={`-my-1.5 inline-flex items-center rounded-full markets-pill px-3.5 py-1.5 text-sm font-medium transition-all duration-500 ${isLightMode ? "is-light text-black" : "text-white"}`}
+              >
+                Connect AI
+              </Link>
               <a
                 href={MARKETS_URL}
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Markets: open TRECC Pulse in a new tab"
-                className={`-my-1.5 inline-flex items-center rounded-full markets-pill px-3.5 py-1.5 text-sm font-medium transition-all duration-500 ${isLightMode ? "is-light text-black" : "text-white"}`}
+                className={`text-sm font-medium transition-colors duration-500 ${isLightMode
+                  ? "text-gray-600 hover:text-black"
+                  : "text-[#8A8D93] hover:text-white"
+                  }`}
               >
                 Markets
               </a>
